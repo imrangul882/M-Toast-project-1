@@ -26,8 +26,9 @@
 //       placeholder='Enter your name' 
 //       {...register("name", {required:"Name is required",})}
 //       style={{
-//         width:'100',
-//         padding:"100px",
+//         width: '600px',
+//         margin: "10px",
+//         padding: "10px",
 //         border:errors.name ? "2px solid red": "10px solid green",
 //         borderRadius:"5px"
 //       }}
@@ -49,8 +50,9 @@
 //        } 
 //       })}
 //       style={{
-//         width:'100',
-//         padding:"100px",
+//         width: '600px',
+//         padding: "10px",
+//         margin: "5px",
 //         border:errors.email ? "2px solid red": "10px solid green",
 //         borderRadius:"5px"
 //       }}
@@ -87,7 +89,7 @@
 //         <p style={{color:"red", marginTop:"5px"}}>{errors.password.message}</p>
 //       )}
 //       </div>
-       //       <button type='submit'>submit</button>
+//              <button type='submit'>submit</button>
 //   </form> 
 //  </div>
 //      </>
@@ -106,7 +108,7 @@ const App = () => {
     <div>
       <Home/>
       <ToastContainer/>
-      
+
    </div>
   )
 }
